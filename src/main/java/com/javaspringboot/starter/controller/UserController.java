@@ -3,7 +3,6 @@ package com.javaspringboot.starter.controller;
 import com.javaspringboot.starter.model.response.UserModel;
 import com.javaspringboot.starter.model.response.ResponseModel;
 import com.javaspringboot.starter.service.UserService;
-import org.apache.catalina.User;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
